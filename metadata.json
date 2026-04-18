@@ -1,0 +1,6 @@
+{
+  "name": "PROTOCOL: SERPENT_CORE",
+  "description": "Cryptic interface bridging generative audio synthesis and primitive coordinate tracking (Snake).",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
